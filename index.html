@@ -92,6 +92,22 @@
       .section {
         padding: 76px 0;
       }
+      .hero-content {
+        display: grid;
+        justify-items: center;
+        gap: 20px;
+        text-align: center;
+      }
+      .hero-content .app-icon-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: min(416px, 100%);
+        gap: 16px;
+      }
+      .hero-content .development-app-link {
+        width: 100%;
+        padding: 12px;
+      }
       .hero, .subpage-hero {
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(280px, 0.85fr);
@@ -289,10 +305,10 @@
               (!appsActive ? "active" : "") +
               '" type="button" aria-pressed="' +
               !appsActive +
-              '" data-home-toggle="development">In Development</button></div></div></section>' +
-              '<section class="section app-logo-section"><div class="app-icon-grid">' +
+              '" data-home-toggle="development">In Development</button></div>' +
+              '<div class="app-icon-grid">' +
               iconContent +
-              "</div></section>" +
+              "</div></div></section>" +
               '<section class="section"><div class="section-header"><h2>' +
               sectionTitle +
               '</h2></div><div class="principle-grid"><div class="info-card"><h3>Practical</h3><p>Every app should solve a real and identifiable problem.</p></div><div class="info-card"><h3>Easy to use</h3><p>Important features should be easy to find and understand.</p></div><div class="info-card"><h3>Honest development</h3><p>Apps in development, testing and public release should be clearly identified.</p></div><div class="info-card"><h3>Built with feedback</h3><p>Real user feedback should influence how products are improved.</p></div></div></section>'

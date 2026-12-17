@@ -53,13 +53,7 @@ export function HomePage() {
               In Development
             </button>
           </div>
-        </div>
-        <AppVisual />
-      </section>
-
-      {activeHeroToggle === "apps" || activeHeroToggle === "development" ? (
-        <section className="section app-logo-section" aria-label="Our Apps">
-          <div className="app-icon-grid">
+          <div className="app-icon-grid" aria-live="polite">
             {activeHeroToggle === "apps" ? (
               publishedApps.map((app) => (
                 <a
@@ -94,8 +88,9 @@ export function HomePage() {
               ))
             )}
           </div>
-        </section>
-      ) : null}
+        </div>
+        <AppVisual />
+      </section>
 
       <section className="section">
         <SectionHeader
