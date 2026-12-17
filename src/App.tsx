@@ -11,6 +11,7 @@ import { NorskKryssordPrivacyPolicyPage } from "./pages/NorskKryssordPrivacyPoli
 import { NorskKryssordTestingPage } from "./pages/NorskKryssordTestingPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
 import { SupportPage } from "./pages/SupportPage";
+import { TapLoopPage, TapLoopPrivacyPage } from "./pages/TapLoopPage";
 import { TermsPage } from "./pages/TermsPage";
 
 function getRoute() {
@@ -26,6 +27,12 @@ function getRoute() {
 
 function renderPage(route: string) {
   switch (route) {
+    case "/taploop":
+    case "/taploop/":
+      return <TapLoopPage />;
+    case "/taploop/privacy-policy":
+    case "/taploop/privacy-policy/":
+      return <TapLoopPrivacyPage />;
     case "/nlp-trainer":
       return <NlpTrainerPage />;
     case "/nlp-trainer/testing":

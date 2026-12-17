@@ -13,6 +13,11 @@ export function PrivacyPolicyPage() {
         the user's device. The app does not require client information to be
         stored on Bernhard Apps servers.
       </p>
+      <h2>TapLoop Auto Clicker</h2>
+      <p>
+        Learn how TapLoop handles gestures, saved scripts and Android backups
+        in the <a href="/taploop/privacy-policy">TapLoop Privacy Policy</a>.
+      </p>
       <h2>Backups and exports</h2>
       <p>
         Users are responsible for handling any files, backups, summaries or PDF

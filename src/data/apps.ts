@@ -80,4 +80,19 @@ export const apps: AppInfo[] = [
     testingUrl: "/norsk-kryssord/testing",
     iconUrl: "/norsk-kryssord-icon.webp",
   },
+  {
+    id: "taploop",
+    name: "TapLoop Auto Clicker",
+    category: "development",
+    status: "In development",
+    summary: "Record and replay your own taps and swipes on Android.",
+    longDescription:
+      "Record a sequence of taps and swipes or place targets one at a time. Adjust the pauses, choose how often to repeat the sequence and control playback from a floating panel.",
+    features: ["Record gestures", "Place targets", "Replay scripts"],
+    playStoreUrl: "",
+    testingUrl: "/taploop",
+    privacyUrl: "/taploop/privacy-policy",
+    supportUrl: "/support",
+    iconUrl: "/taploop-icon.svg",
+  },
 ];

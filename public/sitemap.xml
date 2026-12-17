@@ -40,4 +40,12 @@
     <loc>https://bernhardapps.com/contact</loc>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://bernhardapps.com/taploop</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bernhardapps.com/taploop/privacy-policy</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>
